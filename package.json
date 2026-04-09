@@ -1,0 +1,36 @@
+{
+  "name": "ssc-mock-test-site",
+  "version": "1.0.0",
+  "description": "SSC mock test website with centered questions and side ads",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "build": "node scripts/build-pages.js"
+  },
+  "keywords": [
+    "ssc",
+    "mock-test",
+    "google-ads",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.3.2",
+    "express-session": "^1.19.0",
+    "helmet": "^8.1.0",
+    "memorystore": "^1.6.7",
+    "multer": "^2.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

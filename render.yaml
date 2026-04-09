@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: ssc-mock-test
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    disk:
+      name: ssc-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BASE_URL
+        sync: false
+      - key: BOOK_REQUESTS_FILE
+        value: /var/data/book-requests.json
+      - key: MOCK_TESTS_FILE
+        value: /var/data/mock-tests.json
+      - key: MOCK_UPLOADS_DIR
+        value: /var/data/mock-uploads
+      - key: MOCK_FILE_MAX_MB
+        value: "5"
+      - key: ADSENSE_CLIENT_ID
+        sync: false
+      - key: ADSENSE_LEFT_SLOT
+        sync: false
+      - key: ADSENSE_RIGHT_SLOT
+        sync: false
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        sync: false

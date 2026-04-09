@@ -1,0 +1,16 @@
+name = "ssc-mock-test"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-11-12"
+
+[vars]
+# Change this to your live Pages domain
+BASE_URL = "https://ssc-mock-test.pages.dev"
+
+[[kv_namespaces]]
+binding = "BOOK_REQUESTS"
+id = "preview-book-requests-kv-id"
+
+[env.production]
+[[env.production.kv_namespaces]]
+binding = "BOOK_REQUESTS"
+id = "prod-book-requests-kv-id"
